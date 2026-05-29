@@ -1,0 +1,2 @@
+echo "my_env/" >> .gitignore
+echo "db.sqlite3" >> .gitignore
